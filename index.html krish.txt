@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Krish Kumar Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      line-height:1.6;
+    }
+
+    header{
+      padding:40px;
+      text-align:center;
+      background:#111827;
+    }
+
+    header h1{
+      font-size:42px;
+      margin-bottom:10px;
+    }
+
+    header p{
+      color:#cbd5e1;
+      font-size:18px;
+    }
+
+    section{
+      padding:40px;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .card{
+      background:#1e293b;
+      padding:25px;
+      border-radius:15px;
+      margin-bottom:25px;
+    }
+
+    h2{
+      margin-bottom:15px;
+      color:#38bdf8;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 22px;
+      background:#38bdf8;
+      color:black;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:bold;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#111827;
+      color:#94a3b8;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Krish Kumar</h1>
+  <p>B.Tech CSE (AI/ML) Student | Tech Enthusiast</p>
+</header>
+
+<section>
+
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am currently pursuing B.Tech in Computer Science Engineering with specialization in AI and Machine Learning. I am passionate about technology, AI tools, and learning modern digital skills.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Skills</h2>
+    <ul>
+      <li>Basic HTML & CSS</li>
+      <li>AI Tools Knowledge</li>
+      <li>Communication Skills</li>
+      <li>Social Media & Growth Ideas</li>
+      <li>Quick Learner</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Projects</h2>
+    <p>
+      Personal Portfolio Website using HTML and CSS.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: krish@example.com</p>
+
+    <a href="#" class="btn">Connect With Me</a>
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Krish Kumar Portfolio
+</footer>
+
+</body>
+</html>
